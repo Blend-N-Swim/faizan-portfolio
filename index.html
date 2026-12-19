@@ -395,26 +395,34 @@ figure:after  { inset: 11% 2%; transform: rotate(-18deg); border-color: color-mi
   background: rgba(16, 14, 12, 0.80); backdrop-filter: blur(12px);
   border: 1px solid var(--line); box-shadow: 0 12px 30px rgba(0, 0, 0, 0.42);
 }
-.tools input[type="range"] {
+.tools input[type="range"],
+.trap-controls input[type="range"] {
   -webkit-appearance: none; appearance: none;
-  width: 120px; height: 22px; background: transparent; cursor: pointer; margin: 0;
+  height: 22px; background: transparent; cursor: pointer; margin: 0;
 }
-.tools input[type="range"]::-webkit-slider-runnable-track {
+.tools input[type="range"] { width: 120px; }
+.trap-controls input[type="range"] { width: 100%; }
+.tools input[type="range"]::-webkit-slider-runnable-track,
+.trap-controls input[type="range"]::-webkit-slider-runnable-track {
   height: 5px; border-radius: 999px;
   background: rgba(255, 255, 255, 0.22);
 }
-.tools input[type="range"]::-webkit-slider-thumb {
+.tools input[type="range"]::-webkit-slider-thumb,
+.trap-controls input[type="range"]::-webkit-slider-thumb {
   -webkit-appearance: none; appearance: none;
   width: 16px; height: 16px; border-radius: 50%; margin-top: -5.5px;
   background: var(--a); border: 2px solid #120f0c;
   box-shadow: 0 0 10px color-mix(in srgb, var(--a) 60%, transparent);
   transition: transform 0.14s ease;
 }
-.tools input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.15); }
-.tools input[type="range"]::-moz-range-track {
+.tools input[type="range"]::-webkit-slider-thumb:hover,
+.trap-controls input[type="range"]::-webkit-slider-thumb:hover { transform: scale(1.15); }
+.tools input[type="range"]::-moz-range-track,
+.trap-controls input[type="range"]::-moz-range-track {
   height: 5px; border-radius: 999px; background: rgba(255, 255, 255, 0.22);
 }
-.tools input[type="range"]::-moz-range-thumb {
+.tools input[type="range"]::-moz-range-thumb,
+.trap-controls input[type="range"]::-moz-range-thumb {
   width: 15px; height: 15px; border-radius: 50%;
   background: var(--a); border: 2px solid #120f0c;
   box-shadow: 0 0 10px color-mix(in srgb, var(--a) 60%, transparent);
@@ -458,7 +466,6 @@ figure:after  { inset: 11% 2%; transform: rotate(-18deg); border-color: color-mi
 .trap-seam { position: absolute; top: 0; bottom: 0; left: 50%; border-left: 1.5px dashed rgba(0,0,0,0.55); pointer-events: none; }
 .trap-tag { position: absolute; bottom: 10px; padding: 4px 9px; border-radius: 999px; background: rgba(12,10,9,0.78); color: #fff6e6; font: 700 10px/1 "Consolas", monospace; }
 .trap-controls { display: grid; grid-template-columns: 1fr auto; gap: 10px 14px; align-items: center; font: 600 11.5px/1.3 "Consolas", monospace; color: #f0e4cd; }
-.trap-controls input[type="range"] { width: 100%; accent-color: var(--a); }
 
 /* Unified Proof Check Walkthrough Cards & Checklist */
 .proof-grid {
